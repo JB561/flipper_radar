@@ -1,0 +1,9 @@
+App(
+    appid="ble_radarr",
+    name="Internal BLE Radar",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ble_radar_main",
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    requires=["gui"],
+)
